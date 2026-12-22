@@ -1,2 +1,9 @@
 CONTRIBUTIONS FOLDER Put here: one contribution statement from EVERY member. Who: every member writes and commits their own file. Example: CONTRIBUTION_Nakato.txt
 
+NAME: Mbatudde Shakirah
+REG. NO. : VU-BBC-2607-5063-DAY
+ROLE: Create a repository in GitHub.
+What I produced:
+Am the repository manager. I created the repository, invited my group members, built the ICT1201_CW1_G09. I will zip it when we have completed the work and share with my group members to upload to Vclass.
+
+
