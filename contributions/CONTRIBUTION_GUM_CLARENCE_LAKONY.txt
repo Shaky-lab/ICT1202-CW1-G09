@@ -1,0 +1,8 @@
+Name: GUM CLARENCE LAKONY
+Reg. number: VU-BCS-2607-1663-DAY
+Role: Problem analyst B
+What I produced:
+- The Expected Output For Rows 0-9 
+- The Rejection Rules 
+My main commits (short commit IDs):
+c2e6c68 Add Expected Output and Rejection Rules
