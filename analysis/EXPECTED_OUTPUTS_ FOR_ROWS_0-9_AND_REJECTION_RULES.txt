@@ -25,6 +25,6 @@ Example 1(Row 3)
 Rejection Rules
 
 INPUT	            REJECT WHEN	                 MESSAGE 
-Category	It is not 1,2 or 3	Customer Category must be 1,2 Or 3
-Units used	Below 0 or above 20000	Units used must be a whole number from 0 to  20000 kWh
+Category	       It is not 1,2 or 3	           Customer Category must be 1,2 Or 3
+Units used	     Below 0 or above 20000	       Units used must be a whole number from 0 to  20000 kWh
 
