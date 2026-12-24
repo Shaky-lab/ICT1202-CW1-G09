@@ -5,17 +5,17 @@ VERSION B
 PROBLEM ANALYST B : ELECTRICITY BILL
 EXPECTED OUTPUTS
 
-ROWS CATERGORY	UNITS	      CHECKS	                ENERGY	  FIXED	     TOTAL
-0	1	 0	Domestic, no units	        0	  3000	     3000
-1	1	100	Domestic, no units	        75000	  3000	     78000
-2	2	0	Commercial, no units	        0	  10000	     10000
-3	2	500	Commercial, no units	        325000	  10000	     335000
-4	3	1000	Industrial, ordinary	        400000	  50000	     450000
-5	3	20000	industrial, largest reading	8000000	  50000	     8050000
-6	1	20000	Domestic Largest reading	15000000  3000	     15003000
-7	2	1	Commercial, one unit	        650	  10000	     10650
-8	4	100	Unknown category	        No Slip	  No slip    Rejected 
-9	1	-5	Negative Units	                No Slip	  No Slip    Rejected
+ROWS CATERGORY	UNITS	        CHECKS	                  ENERGY	     FIXED	     TOTAL
+0	    1	          0	          Domestic, no units	         0	        3000	     3000
+1	    1	          100	        Domestic, no units	         75000	    3000	     78000
+2	    2	          0	          Commercial, no units	       0	        10000	     10000
+3	    2	          500	        Commercial, no units	       325000	    10000	     335000
+4	    3	          1000	      Industrial, ordinary	       400000	    50000	     450000
+5	    3	          20000	      Industrial, largest reading	 8000000	  50000	     8050000
+6	    1	          20000	      Domestic Largest reading	   15000000   3000	     15003000
+7	    2	          1	          Commercial, one unit	       650	      10000	     10650
+8	    4	          100	        Unknown category	           No Slip	  No slip    Rejected 
+9	    1	          -5	        Negative Units	             No Slip	  No Slip    Rejected
 
 Working Energy = units X rate 
 Total = Energy + fixed charge.
