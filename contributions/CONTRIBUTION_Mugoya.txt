@@ -1,0 +1,7 @@
+Name: Mugoya Arafat
+Reg. number: VU-BIT-2607-1837-DAY
+Role: Flowchart designer B
+What I produced:
+- Validation/rejection and category switch subflow flowchart for Case 14 Version B (design/flowchart_partB.svg)
+My main commits (short commit IDs):
+075b3dd Add validation and category switch flowchart subflow for Case 14 Version B
