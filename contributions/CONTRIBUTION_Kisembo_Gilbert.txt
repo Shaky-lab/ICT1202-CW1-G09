@@ -1,0 +1,9 @@
+Name:Kisembo Gilbert
+Reg. number: VU-BIT-2607-0305-DAY
+Role: Problem analyst
+What I produced:
+ 	I produced the IPO table.
+        I documented bussiness rules lists for Version B (design/ipo_table1.pdf)
+        I documented constants (rates and limits)
+My main commits (short commit IDs):
+ f1b33d3 Add IPO table and rules list for Version B
