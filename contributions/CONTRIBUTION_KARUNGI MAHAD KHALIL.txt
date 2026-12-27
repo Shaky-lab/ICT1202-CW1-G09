@@ -1,0 +1,6 @@
+Name:KARUNGI MAHAD KHALIL
+Reg.number:VU-BBC-2607-5218-DAY
+Role:Pseudocode writer
+What I produced:
+    I wrote the Pseudocode for the whole program my main commits (short commit IDs):
+    
