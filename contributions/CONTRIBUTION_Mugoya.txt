@@ -10,7 +10,7 @@ What I produced:
 - Subflow 2 (Connector B -> Connector C): category switch setting Domestic (rate 750, fixed 3000), Commercial (rate 650, fixed 10000), Industrial (rate 400, fixed 50000).
 - Combined subflow with main flowchart into flowchart.pdf.
 
-My main commits (short commit IDs):
+My main commits ID b37535a: 
 5734efb Merge pull request #2 from Shaky-lab/Slot-6-Flowchart
 075b3dd Add validation and category switch flowchart subflow
 <new-hash> Update error messages to match program output and combine flowchart.pdf
