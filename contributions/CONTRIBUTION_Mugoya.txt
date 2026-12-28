@@ -1,7 +1,16 @@
 Name: Mugoya Arafat
 Reg. number: VU-BIT-2607-1837-DAY
-Role: Flowchart designer B
+Role: Flowchart designer B (Slot 6)
+
 What I produced:
-- Validation/rejection and category switch subflow flowchart for Case 14 Version B (design/flowchart_partB.svg)
+- Validation/rejection and category switch subflow flowchart for the Electricity Bill System (ICT1202-CW1-G09).
+- Subflow 1 (Connector A -> Connector B): validates customer category (whole number, 1-3) and units consumed (whole number, 0-20000 kWh), with error messages matching the C program:
+  * Error: Customer category must be 1, 2 or 3.
+  * Error: Units used must be a whole number from 0 to 20000 kWh.
+- Subflow 2 (Connector B -> Connector C): category switch setting Domestic (rate 750, fixed 3000), Commercial (rate 650, fixed 10000), Industrial (rate 400, fixed 50000).
+- Combined subflow with main flowchart into flowchart.pdf.
+
 My main commits (short commit IDs):
-075b3dd Add validation and category switch flowchart subflow for Case 14 Version B
+5734efb Merge pull request #2 from Shaky-lab/Slot-6-Flowchart
+075b3dd Add validation and category switch flowchart subflow
+<new-hash> Update error messages to match program output and combine flowchart.pdf
