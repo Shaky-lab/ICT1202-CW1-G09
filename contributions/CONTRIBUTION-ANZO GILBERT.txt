@@ -1,1 +1,14 @@
+Individual Contribution – Anzo Gilbert
 
+Name: Anzo Gilbert
+Registration Number: VU-BSF-2607-3935-DAY
+Course Unit: ICT1202
+Group: 9
+Project: ICT1202-CW1-G09
+Case Study: 14 – Landlord Electricity Billing System
+
+My Contribution
+
+I was responsible for creating the main system flowchart for the Landlord Electricity Billing System, illustrating the program’s processes, decisions and overall logic.
+
+COMMIT ID: a9d623a
