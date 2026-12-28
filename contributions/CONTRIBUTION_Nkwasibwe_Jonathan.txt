@@ -1,0 +1,30 @@
+INDIVIDUAL CONTRIBUTION STATEMENT
+
+Name: Nkwasibwe Jonathan
+Registration Number: VU-BSF-2607-4199-DAY
+GitHub Username: Jonat111
+Group: 9
+Case: 14 – Electricity Bill Calculator
+Role: Coder
+
+Work Completed:
+
+1.Developed the Group 9 electricity bill calculator using C.
+
+2.Implemented customer category validation.
+
+3.Implemented electricity unit validation (0–20,000 kWh).
+
+4.Implemented electricity charge and fixed charge calculations.
+
+5.Displayed the final electricity bill receipt.
+
+6.Tested the program using Row 9 (invalid negative units).
+
+7.Uploaded the test screenshot to the group's GitHub repository.
+
+8.Submitted the code through Pull Request #3.
+
+Commit IDs: 69a9452, 89219cb
+
+Pull Request: https://github.com/Shaky-lab/ICT1202-CW1-G09/pull/3
