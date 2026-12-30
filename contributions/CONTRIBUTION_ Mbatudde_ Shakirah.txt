@@ -1,5 +1,28 @@
+INDIVIDUAL CONTRIBUTION STATEMENT 
+
 NAME: Mbatudde Shakirah
 REG. NO. : VU-BBC-2607-5063-DAY
+Git hub User: Shaky-lab
+
+Group 9
+Case Study: 14 – Landlord Electricity Billing System
+
 ROLE: Create a repository in GitHub.
+
 What I produced:
-Am the repository manager. I created the repository, invited my group members, built the ICT1201_CW1_G09. I will zip it when we have completed the work and share with my group members to upload to Vclass.
+I am the repository manager. 
+
+I created the repository, invited my group members, built the ICT1201_CW1_G09. 
+
+I will zip it when we have completed the work and share with my group members to upload to Vclass.
+
+I moved the IPO table from design folder to the analysis folder with commit ID 993a154
+
+Merged and accepted Jonathan's request with commit ID e5ba105
+
+Checked the group's electricity bill calculator using C if it works perfectly
+
+Uploaded my own screenshot for my row 3 to the groups Git hub repository
+
+Commit IDs: 993a154, e5ba105
+
