@@ -4,7 +4,7 @@
 GROUP DETAILS
 - Course: ICT1202
 - Group: Group 9
-- Client: [Your Client Name]
+- Client: MR.ODONGO BENERD 
 
 BILLING RATES
 Category 1 (Domestic)    -> Rate: 750 UGX,  Fixed: 3,000 UGX
