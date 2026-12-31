@@ -1,0 +1,19 @@
+NAME: Jordan Opedun
+REG. NO. : VU-BIT-2607-0410-DAY
+Initial ROLE: Coder, Changed to analysis and testing, since code was done by coder 1.
+Analysis: Pseudo code against C++ code, Checking for misalignments
+
+Findings;
+	
+Customer Category;  The pseudocode only checks whether input is numeric and between 1 and 3, yet the C program checks that input is specifically whole number and between 1 and 3. Therefore, there is a misalignment and pseudocode needs updating
+Units consumed; The pseudocode still only checks for numeric input and range, while the C program checks whole numbers and range. So in this area, the pseudocode needs improvement.
+Decimal rejection; This area is not well specified in the pseudocode yet the C program rejects decimal values; this means there is a missing explanation in the pseudocode.
+Decimal rejection; This is still not well specified in the pseudocode while the C program rejects decimal values and gives an error message, as shown in the testing screenshots. this area also does not align completely across the pseudocode and C program.
+Business name. The C program does not display a business name as per the pseudocode and lecturer's guide.
+
+ADJUSTMENTS;
+Necessary adjustments have been made to the pseudocode as per the findings above.
+Creating and adding the business name as "AfriVolt Solutions"
+Adjusting the money datatypes to "Int", from "long long"
+
+

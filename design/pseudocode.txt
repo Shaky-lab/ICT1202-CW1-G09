@@ -16,22 +16,28 @@ START
     OUTPUT program name, business name, group number
 
     // Input 1: customer category
+    
     INPUT category
 
-    IF category is not a number OR category < 1 OR category > 3 THEN
-        OUTPUT "Error: customer category must be 1, 2 or 3."
-    ELSE
+    IF category is not a valid whole number OR category < 1 OR category > 3 
+      THEN
+         OUTPUT "Error: customer category must be 1, 2 or 3."
+	Terminate program
+      ELSE
 
-        // Input 2: units used
+    // Input 2: units used
+
         INPUT units
 
-        IF units is not a number OR units < 0 OR units > MAX_UNITS THEN
-            OUTPUT "Error: units used must be a whole number from 0 to 20000."
+        IF units is not a valid whole number OR units < 0 OR units > MAX_UNITS 
+	  THEN
+             OUTPUT "Error: units used must be a whole number from 0 to 20000."
+	    Terminate program
         ELSE
 
-            OUTPUT bill heading
+    OUTPUT bill heading
 
-            // Pick the rate and fixed charge for the category
+    // Pick the rate and fixed charge for the category
             IF category = 1 THEN
                 SET rate = DOMESTIC_RATE
                 SET fixed = DOMESTIC_FIXED
@@ -41,7 +47,7 @@ START
                 SET fixed = COMMERCIAL_FIXED
                 OUTPUT "Category", "Commercial"
             ELSE
-                // Only 3 is left, because category was checked above
+    // Only 3 is left, because category was checked above
                 SET rate = INDUSTRIAL_RATE
                 SET fixed = INDUSTRIAL_FIXED
                 OUTPUT "Category", "Industrial"
@@ -51,8 +57,15 @@ START
             SET energy = units * rate
             SET total = energy + fixed
 
-            OUTPUT units, rate, energy, fixed
-            OUTPUT total
+            OUTPUT
+		Business name
+		Group number
+		Customer category
+		units cosumed, 
+		rate per unit, 
+		energy charge, 
+		fixed charge,
+            	total bill
 
         END IF
 
