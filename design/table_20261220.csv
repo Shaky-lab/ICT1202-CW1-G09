@@ -9,5 +9,5 @@ Slot,Name,REG NO.,GitHub username,Role,Main work to commit
 8,Jordan Opedun,VU-BIT-2607-0410-DAY,jordankopm-svg,Coder C / integration,"GCC compile check, integrate code, boundary checks, final src/cw1_g09.c"
 9,Mugenyi Sadam,VU-BSF-2607-2835-DAY,SADAMBADIE41,Tester A,"Run rows 0–4, save row0.png–row4.png"
 10,Mugisha Jean Luke,VU-DIT-2607-5504-DAY,Jeanluc99-del,Tester B,"Run rows 0–4, save row0.png–row4.png"
-11,Remaining member 1 — add username,Tester B,"Run rows 5–9, save row5.png–row9.png, check no slip on rows 8,9"
-12,Remaining member 2 — add username,Documenter / QA,"README.txt, help with DESIGN_DECISIONS.txt, collect CONTRIBUTION_<name>.txt, check ZIP structure"
+11,Remaining member 1, , — add username,Tester B,"Run rows 5–9, save row5.png–row9.png, check no slip on rows 8,9"
+12,Remaining member 2, , — add username,Documenter / QA,"README.txt, help with DESIGN_DECISIONS.txt, collect CONTRIBUTION_<name>.txt, check ZIP structure"
