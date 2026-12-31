@@ -13,7 +13,7 @@ START
     SET INDUSTRIAL_RATE = 400,  INDUSTRIAL_FIXED = 50000
     SET MAX_UNITS = 20000
 
-    OUTPUT program name, business name, group number
+    OUTPUT program name, AFRIVOLT SOLUTIONS, group 09
 
     // Input 1: customer category
     
