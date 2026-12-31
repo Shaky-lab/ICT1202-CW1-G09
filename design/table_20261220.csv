@@ -1,13 +1,13 @@
 Slot,Name,REG NO.,GitHub username,Role,Main work to commit
 1,Mbatudde Shakirah,VU-BBC-2607-5063 DAY,Shaky-lab,Group leader / repository manager / Tester,"Owns/manages ICT1202-CW1-G09, invites members, keeps timeline, tags cw1-final, builds ICT1202_CW1_G09.zip, shares ZIP with group"
-2,gilbertkisembo4,Problem analyst A,IPO table + Version B constants/rules list
-3,danzildax-collab,Problem analyst B,Expected outputs for rows 0–9 + rejection rules
-4,Jeanluc99-del,Pseudocode writer,design/pseudocode.txt
-5,aenzo-gil,Flowchart designer A,Main flowchart
-6,remkhans911-ctrl,Flowchart designer B,Validation/rejection + category switch subflow; combine flowchart.pdf
-7,0xkhallcode,Coder A,"Program skeleton, constants, prompts, scanf checks"
-8,Jonat111,Coder B,"Category switch, energy/fixed/total calculation, receipt, extensions"
-9,jordankopm-svg,Coder C / integration,"GCC compile check, integrate code, boundary checks, final src/cw1_g09.c"
-10,SADAMBADIE41,Tester A,"Run rows 0–4, save row0.png–row4.png"
+2,Gilbert Kisembo,VU-BIT-2607-0305-DAY,gilbertkisembo4,Problem analyst A,IPO table + Version B constants/rules list
+3,Gum Clarence Lakony,VU-BCS-2607-1663-DAY,danzildax-collab,Problem analyst B,Expected outputs for rows 0–9 + rejection rules
+4,Anzo Gilbert,VU-BCS-2607-1663-DAY,aenzo-gil,Flowchart designer A,Main flowchart
+5,Mugoya Arafat,VU-BIT-2607-1837-DAY,remkhans911-ctrl,Flowchart designer B,Validation/rejection + category switch subflow; combine flowchart.pdf
+6,Nkwasibwe Jonathan,VU-BSF-2607-4199-DAY,Jonat111,Coder A,"Category switch, energy/fixed/total calculation, receipt, extensions"
+7,Karungi Mahad Khalil,VU-BBC-2607-5218-DAY,0xkhallcode,Coder B Pseudocode writer,"Program skeleton, constants, prompts, scanf checks"
+8,Jordan Opedun,VU-BIT-2607-0410-DAY,jordankopm-svg,Coder C / integration,"GCC compile check, integrate code, boundary checks, final src/cw1_g09.c"
+9,Mugenyi Sadam,VU-BSF-2607-2835-DAY,SADAMBADIE41,Tester A,"Run rows 0–4, save row0.png–row4.png"
+10,Mugisha Jean Luke,VU-DIT-2607-5504-DAY,Tester.Jeanluc99-del,,design/pseudocode.txt
 11,Remaining member 1 — add username,Tester B,"Run rows 5–9, save row5.png–row9.png, check no slip on rows 8–9"
 12,Remaining member 2 — add username,Documenter / QA,"README.txt, help with DESIGN_DECISIONS.txt, collect CONTRIBUTION_<name>.txt, check ZIP structure"
