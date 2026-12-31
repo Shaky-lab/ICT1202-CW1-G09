@@ -5,7 +5,7 @@ Slot,Name,REG NO.,GitHub username,Role,Main work to commit
 4,Anzo Gilbert,VU-BCS-2607-1663-DAY,aenzo-gil,Flowchart designer A,Main flowchart
 5,Mugoya Arafat,VU-BIT-2607-1837-DAY,remkhans911-ctrl,Flowchart designer B,Validation/rejection + category switch subflow; combine flowchart.pdf
 6,Nkwasibwe Jonathan,VU-BSF-2607-4199-DAY,Jonat111,Coder A,"Category switch, energy/fixed/total calculation, receipt, extensions"
-7,Karungi Mahad Khalil,VU-BBC-2607-5218-DAY,0xkhallcode,Coder B Pseudocode writer,"Program skeleton, constants, prompts, scanf checks,design/pseudocode.txt"
+7,Karungi Mahad Khalil,VU-BBC-2607-5218-DAY,0xkhallcode,Coder B / Pseudocode writer,"Program skeleton, constants, prompts, scanf checks,design/pseudocode.txt"
 8,Jordan Opedun,VU-BIT-2607-0410-DAY,jordankopm-svg,Coder C / integration,"GCC compile check, integrate code, boundary checks, final src/cw1_g09.c"
 9,Mugenyi Sadam,VU-BSF-2607-2835-DAY,SADAMBADIE41,Tester A,"Run rows 0–4, save row0.png–row4.png"
 10,Mugisha Jean Luke,VU-DIT-2607-5504-DAY,Jeanluc99-del,Tester B,"Run rows 0–4, save row0.png–row4.png"
