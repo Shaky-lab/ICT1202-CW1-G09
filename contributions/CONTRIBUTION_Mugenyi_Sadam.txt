@@ -1,0 +1,10 @@
+NAME: MUGENYI SADAM
+Reg. number: VU-BSF-2607-2835-DAY
+ROLE: Tester
+
+WHAT I PRODUCED
+	I tested rows 0 to 4 
+	I also tested my personal row 5 basing on the last digit of my registration number 
+
+MY MAIN COMMITS:
+ 
