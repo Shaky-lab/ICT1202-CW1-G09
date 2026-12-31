@@ -14,6 +14,8 @@ I am the repository manager.
 
 I created the repository, invited my group members, built the ICT1201_CW1_G09. 
 
+Added every member's registration number and names to the table in design.
+
 I will zip it when we have completed the work and share with my group members to upload to Vclass.
 
 I moved the IPO table from design folder to the analysis folder with commit ID 993a154
@@ -25,4 +27,6 @@ Checked the group's electricity bill calculator using C if it works perfectly
 Uploaded my own screenshot for my row 3 to the groups Git hub repository
 
 Commit IDs: 993a154, e5ba105
+
+e2315ab, 44aee6d, 36bf40d, 87d50d8, 747433d, d97ab57, 4289343, a6c9e07, 44da6b1, 6f26f93
 
