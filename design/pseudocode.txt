@@ -1,4 +1,4 @@
-ICT1202 Coursework One - Group 9
+ICT1202 Coursework One - Group 09
 Case 14, Version B: electricity bill by customer category
 PSEUDOCODE FOR THE WHOLE PROGRAM
 
