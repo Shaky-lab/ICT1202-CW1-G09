@@ -1,8 +1,8 @@
 Slot,Name,REG NO.,GitHub username,Role,Main work to commit
 1,Mbatudde Shakirah,VU-BBC-2607-5063 DAY,Shaky-lab,Group leader / repository manager / Overall Tester,"Owns/manages ICT1202-CW1-G09, invites members, keeps timeline, tags cw1-final, builds ICT1202_CW1_G09.zip, shares ZIP with group"
 2,Gilbert Kisembo,VU-BIT-2607-0305-DAY,gilbertkisembo4,Problem analyst A,IPO table + Version B constants/rules list
-3,Gum Clarence Lakony,VU-BSF-2607-3935-DAY,danzildax-collab,Problem analyst B,Expected outputs for rows 0–9 + rejection rules
-4,Anzo Gilbert,VU-BCS-2607-1663-DAY,aenzo-gil,Flowchart designer A,Main flowchart
+3,Gum Clarence Lakony,VU-BCS-2607-1663-DAY,danzildax-collab,Problem analyst B,Expected outputs for rows 0–9 + rejection rules
+4,Anzo Gilbert,VU-BSF-2607-3935-DAY,aenzo-gil,Flowchart designer A,Main flowchart
 5,Mugoya Arafat,VU-BIT-2607-1837-DAY,remkhans911-ctrl,Flowchart designer B,Validation/rejection + category switch subflow; combine flowchart.pdf
 6,Nkwasibwe Jonathan,VU-BSF-2607-4199-DAY,Jonat111,Coder A / Tester A,"Category switch, energy/fixed/total calculation, receipt, extensions"
 7,Karungi Mahad Khalil,VU-BBC-2607-5218-DAY,0xkhallcode,Coder B / Pseudocode writer,"Program skeleton, constants, prompts, scanf checks,design/pseudocode.txt"
