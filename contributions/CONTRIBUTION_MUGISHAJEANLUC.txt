@@ -1,0 +1,11 @@
+Project Details
+
+Course Unit: ICT1202
+Group Name: Group 9
+Project: Afrivolt Solutions Electricity Bill System
+Name: MUGISHA JEAN LUC
+Registration Number: VU-DIT-2607-5504-DAY
+Role: Tester
+What I Produced
+Test Build Script (test_build.cpp): added and verified test_build.cpp just like we did in GitHub
+Row 4 Testing & Evidence (row4_mugisha_jeanluc.png): Tested Row 4 against expected billing results, confirmed it passed, and uploaded row4_mugisha_jeanluc.png as evidence.
