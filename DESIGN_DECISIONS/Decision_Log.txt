@@ -1,0 +1,81 @@
+DESIGN_DECISIONS
+
+ICT1202 Coursework 1 - Group 9
+
+Case 14, Version B: electricity bill by customer category
+
+Business Name: AFRIVOLT SOLUTIONS.
+
+DESIGN DECISIONS
+ 
+1. Purpose
+   Our program calculates a tenant's electricity bill for a landlord, based
+   on the customer category and the units used. The business name shown is
+   AfriVolt Solutions. The program is written in C (src/cw1_g09.c).
+ 
+2. Inputs, processing and outputs
+   Inputs:     customer category (1, 2 or 3), then units used in kWh.
+   Processing: check each input, pick the rate and fixed charge for the
+               category, then calculate the bill.
+   Outputs:    a bill, or an error message and no bill.
+ 
+3. Constants
+   Category        Rate per unit (UGX)    Fixed charge (UGX)
+   1 Domestic              750                   3000
+   2 Commercial            650                  10000
+   3 Industrial            400                  50000
+   MAX_UNITS = 20000 kWh.
+   The rates, fixed charges and upper limit are named constants, so each is
+   defined in one place and is easy to check and change.
+ 
+4. Input validation
+   - The category must be a whole number: 1, 2 or 3.
+   - Units must be a whole number from 0 to 20000. Both limits are accepted.
+   - Text, decimals and out-of-range values are rejected.
+   - The program stops at the first wrong input, names the problem and
+     prints no bill.
+   We read each line with fgets and convert it with strtol. 
+   This lets us;
+   - Detect entries such as "abc" or "2.5". One function, read_integer, is used
+   for both inputs so the checking is not repeated.
+ 
+5. Category selection
+   We decided an if / else if / else chain sets the category name, rate and fixed
+   charge. The category is checked first, so the final else can only mean
+   category 3.
+ 
+6. Calculations
+   Our calculations were decided as below;
+   Energy charge = units x rate
+   Total bill    = energy charge + fixed charge
+   The fixed charge applies even when 0 units are used. Money is in whole Ugandan
+   shillings and stored as int. The largest possible total, UGX 15,003,000,
+   fits easily in an int.
+ 
+7. Bill layout
+   We decided our bill should display the business name, group number, customer category, units,
+   rate per unit, energy charge, fixed charge and total bill.
+ 
+8. Testing
+   Row  Category  Units   Expected result
+   0       1          0   UGX 3000
+   1       1        100   UGX 78000
+   2       2          0   UGX 10000
+   3       2        500   UGX 335000
+   4       3       1000   UGX 450000
+   5       3      20000   UGX 8050000
+   6       1      20000   UGX 15003000
+   7       2          1   UGX 10650
+   8       4        100   Rejected: unknown category
+   9       1         -5   Rejected: negative units
+   The program was compiled with GCC and gave the expected result for all
+   ten rows.
+ 
+9. Changes made during development.
+   Below are the changes we were able to notice and change for our program;
+   - The business name was added to the program (AfriVolt Solutions).
+   - The pseudocode was compared with the program to find differences.
+   - Money values are stored as int rather than long long.
+   - Updated our rows after adding business name to the program.
+   - Flowchart updated to the right extension of PDF.
+   - We were not able to add extensions as the member for that role didn't turn up.
