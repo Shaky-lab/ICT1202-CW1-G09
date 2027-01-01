@@ -7,4 +7,6 @@ WHAT I PRODUCED
 	I also tested my personal row 5 basing on the last digit of my registration number 
 
 MY MAIN COMMITS:
- 
+
+
+ 	-16135c0 adding all test rows and my contribution file
