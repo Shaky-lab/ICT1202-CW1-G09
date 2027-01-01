@@ -26,7 +26,9 @@ Checked the group's electricity bill calculator using C if it works perfectly
 
 Uploaded my own screenshot for my row 3 to the groups Git hub repository
 
+I was able to draft down the decisions we took as a group and commit the design  decisions with ID f1530bf
+
 Commit IDs: 993a154, e5ba105
 
-e2315ab, 44aee6d, 36bf40d, 87d50d8, 747433d, d97ab57, 4289343, a6c9e07, 44da6b1, 6f26f93
+e2315ab, 44aee6d, 36bf40d, 87d50d8, 747433d, d97ab57, 4289343, a6c9e07, 44da6b1, 6f26f93, f1530b7
 
