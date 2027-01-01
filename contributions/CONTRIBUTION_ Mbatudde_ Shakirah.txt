@@ -6,6 +6,7 @@ Git hub User: Shaky-lab
 
 Group 9
 Case Study: 14 – Landlord Electricity Billing System
+Business name: AfriVolt Solutions.
 
 ROLE: Create a repository in GitHub.
 
